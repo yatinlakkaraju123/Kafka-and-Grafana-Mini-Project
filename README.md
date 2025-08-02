@@ -50,5 +50,4 @@ This project demonstrates a basic end-to-end event monitoring pipeline using:
 
 <img width="1912" height="902" alt="image" src="https://github.com/user-attachments/assets/8c8c5641-89df-4a6a-8451-43b7d889cf51" />
 
-React UI → Spring Boot Producer → Kafka → Spring Boot Consumer
-→ Micrometer Counter → Prometheus Scrape → Grafana Dashboard
+
